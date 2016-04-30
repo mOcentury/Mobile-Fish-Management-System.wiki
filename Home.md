@@ -4,9 +4,6 @@ This is a mobile application that automatically classifies the fish, determines 
 ## Inspiration
 Fisheries are part of a dynamic socio-ecological system which are very sensitive to many factors, and the fishermen have to face dangerous and treacherous waters on an almost daily basis. We hope to offer a simple but powerful solution that will empower the fishermen. Towards sustainable fisheries, not only for the fish but also for the fishermen.
 
-## What it does?
-This is a mobile application that automatically classifies the fish, determines if it is within the legal limit, geo-tags them to the point where they were caught for analyses and future research. All these were performed with a single photo taken and zero human intervention required for data input. Furthermore, the data is cached when the boat is beyond the cellular coverage, but resumes uploading to a cloud database once the boat returns to shore.
-
 ## How we built it?
 Our approach to the problem is to divide and conquer - break up the problem into several components and tackle each component individually. Using a combination of Computer Vision (CV) and innovation of the mind, we started with identifying the existence of the fish's bill, conduct classification according to spectrum of hue value unique to each fish species, and lastly, perform measurement of the fish based on its species type.
 
